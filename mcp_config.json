@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "duggerbot": {
+      "serverUrl": "http://localhost:8001/sse",
+      "headers": {
+        "Authorization": "Bearer REDACTED_TOKEN"
+      }
+    }
+  }
+}
