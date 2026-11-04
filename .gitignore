@@ -49,7 +49,6 @@ config/*.p12
 .python-version
 
 # Project files (not part of source)
-README.md
 AGENTS.md
 AGENT_CONTRACT.md
 MEMORY.md
